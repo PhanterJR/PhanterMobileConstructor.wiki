@@ -8,17 +8,17 @@ OBS.: Outras importações são baterias incluídas no python e no web2py.
 
 
 **programas instalados - Começar a desenvolver**
-* nodejs (Juntamente com o npm)
-* cordova (Instalado com o npm)
-* phonepag-cli (Instalado com o npm)
-
+* nodejs (Juntamente com o npm) - [Onde encontrar?](https://nodejs.org/en/download/)
+* cordova (Instalado utilizando o npm no shell ou prompt de comando. Ex.: npm install -g cordova)
+* phonegap-cli (Instalado utilizando o npm no shell ou prompt de comando. Ex.: npm install -g phonegap@latest)
 
 **programas opcionais - Para compilar**
-* Java SDK (compilar o apk)
+* Java SDK (compilar o apk) - [Onde encontrar?](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)
+
  
 ## O que o plugin faz?
 
-Pasta do web2py é criada uma pasta com o nome de cordova, nela inicialmente será instalada uma aplicação cordova padrão com o mesmo nome do aplicativo web2py. Para isso, com o plugin instalado, basta acessar a **página principal do plugin**: `http:\\seu_host_web2py:sua_porta\sua_aplicação\plugin_phantermobileconstructor\` que o processo dará início.
+Na pasta do web2py é criada uma pasta com o nome de cordova, nela inicialmente será instalada uma aplicação cordova padrão com o mesmo nome do aplicativo web2py. Para isso, com o plugin instalado, basta acessar a **página principal do plugin**: `http:\\seu_host_web2py:sua_porta\sua_aplicação\plugin_phantermobileconstructor\` que o processo dará início.
 Se tudo der certo, a pasta cordova será criada, o servidor phonegap está rodando e você verá um aplicativo padrão rodando no web2py utilizando o html gerado no phonegap.
 
 ## Como desenvolver?
